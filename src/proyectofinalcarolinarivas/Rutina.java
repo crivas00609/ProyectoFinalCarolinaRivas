@@ -16,16 +16,14 @@ public class Rutina {
     }
 
     public String getNombre() { return nombre; }
-
-    public ArrayList<Ejercicio> getEjercicios() {
-        return ejercicios;
-    }
+       public ArrayList<Ejercicio> getEjercicios() { return ejercicios; }
 
     public String exportarRutina() {
         StringBuilder sb = new StringBuilder();
         sb.append("Rutina: ").append(nombre).append("\n");
         for (Ejercicio e : ejercicios) {
-            sb.append("- ").append(e.getNombre()).append(" (").append(e.getTipo()).append("): ")
+            sb.append("- ").append(e.getNombre())
+              .append(" (").append(e.getTipo()).append("): ")
               .append(e.getDescripcion()).append("\n");
         }
         return sb.toString();

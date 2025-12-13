@@ -10,6 +10,5 @@ public class Usuario {
     }
 
     public String getNombreUsuario() { return nombreUsuario; }
-    public String getContrasena() { return contrasena; }
+       public String getContrasena() { return contrasena; }
 }
-

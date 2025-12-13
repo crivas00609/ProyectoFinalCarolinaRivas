@@ -15,7 +15,7 @@ public class Ejercicio {
     public String getTipo() { return tipo; }
     public String getDescripcion() { return descripcion; }
 
-    @Override
+       @Override
     public String toString() {
         return nombre + " (" + tipo + ")";
     }
